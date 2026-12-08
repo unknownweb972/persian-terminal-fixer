@@ -57,10 +57,8 @@ Works on any Linux/Android terminal, but optimized for **Termux**.
 
 ### 3. Clone the repository
 
-    git clone https://github.com/<your-username>/persian-terminal-fixer.git
+    git clone https://github.com/unknownweb972/persian-terminal-fixer.git
     cd persian-terminal-fixer
-
-Replace `<your-username>` with the actual GitHub username or organization.
 
 ### 4. Verify Python
 
